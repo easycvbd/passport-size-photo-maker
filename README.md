@@ -1,66 +1,35 @@
-# Passport Size Photo Maker — Easy CV BD | পাসপোর্ট সাইজ ছবি মেকার
+# পাসপোর্ট সাইজ ছবি মেকার — Passport Size Photo Maker
 
-**Passport size photo maker online for Bangladesh.** Crop your photo to passport/ID size with Easy CV BD for CVs, job applications, admission and official forms, then download it. Public demo and guide only; no source code, no copied site code.
+ভিসা, ব্যাংক, পাসপোর্ট কিংবা চাকরির আবেদনে **পাসপোর্ট সাইজ ছবি** লাগবেই। Easy CV BD-এর এই টুল দিয়ে মোবাইলের যেকোনো ছবিকে অফিসিয়াল **45mm × 55mm** মাপে crop করে মুহূর্তেই print-ready ছবি তৈরি করুন — স্টুডিওতে যাওয়ার দরকার নেই।
 
-**বাংলাদেশের জন্য অনলাইন পাসপোর্ট সাইজ ছবি মেকার।** Easy CV BD দিয়ে সিভি, চাকরির আবেদন, ভর্তি ও অফিসিয়াল ফর্মের জন্য ছবি পাসপোর্ট/আইডি সাইজে ক্রপ করে ডাউনলোড করুন। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই।
+👉 **[পাসপোর্ট সাইজ ছবি তৈরি করুন](https://easycvbd.com/tools/passport-size-crop.php)**
 
-## Live tool / লাইভ টুল
+## টুলটিতে যা আছে
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/tools/passport-size-crop.php**
+- **সঠিক স্ট্যান্ডার্ড মাপ** — 45mm × 55mm পাসপোর্ট সাইজ; মনে রাখবেন 2×2 inch (51×51mm) আলাদা মাপ
+- **ছবি upload বা ক্যামেরায় তোলা** — গ্যালারি থেকে বাছুন অথবা সরাসরি ক্যামেরা দিয়ে তুলুন
+- **Live output preview** — crop-এর ফলাফল সঙ্গে সঙ্গে দেখা যায়
+- **Smart compression** — এক ক্লিকে ফাইল 100KB-এর মধ্যে নামিয়ে online আবেদনের উপযোগী করা যায়
+- **তিন ধরনের output** — Standard JPG, HD PNG এবং print-ready Document PDF
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## সরকারি চাকরির আবেদনের জন্য
 
-## Features (English)
+টেলিটকসহ সরকারি ফর্মে সাধারণত **300×300 pixel** ছবি ও **300×80 pixel** স্বাক্ষর লাগে — সেগুলোর জন্য [Govt Photo Resizer](https://easycvbd.com/tools/government-300x300-crop.php) ও [Signature Pad](https://easycvbd.com/tools/signature-pad.php) ব্যবহার করুন।
 
-- Crop any photo to passport size online
-- For CV photo, job application, admission and ID forms
-- Simple upload, adjust and download flow
-- Works with mobile photos
-- Download ready-to-use image
-- No software installation needed
+## কীভাবে ব্যবহার করবেন
 
-## ফিচারসমূহ (বাংলা)
+1. ছবি upload করুন বা ক্যামেরায় তুলুন।
+2. মুখ ঠিকমতো রেখে crop সামঞ্জস্য করুন ও preview দেখুন।
+3. JPG, PNG বা PDF ফরম্যাটে download করে print/আবেদনে ব্যবহার করুন।
 
-- যেকোনো ছবি অনলাইনে পাসপোর্ট সাইজে ক্রপ করুন
-- সিভির ছবি, চাকরির আবেদন, ভর্তি ও আইডি ফর্মের জন্য
-- সহজ আপলোড, অ্যাডজাস্ট ও ডাউনলোড প্রক্রিয়া
-- মোবাইলের ছবি দিয়েও কাজ করে
-- ব্যবহার-উপযোগী ছবি ডাউনলোড করুন
-- সফটওয়্যার ইনস্টল লাগে না
+## সাধারণ প্রশ্ন
 
-## How to use / কীভাবে ব্যবহার করবেন
+**মোবাইলে তোলা ছবি চলবে?**
+হ্যাঁ, সামনের দিকে তাকানো পরিষ্কার ছবি হলেই ভালো ফল পাওয়া যায়।
 
-1. Open the live passport photo maker. / লাইভ পাসপোর্ট ছবি মেকার খুলুন।
-2. Upload your photo. / আপনার ছবি আপলোড করুন।
-3. Adjust the crop to passport size. / পাসপোর্ট সাইজে ক্রপ অ্যাডজাস্ট করুন।
-4. Download and use/print. / ডাউনলোড করে ব্যবহার/প্রিন্ট করুন।
+**CV-র ছবির জন্যও ব্যবহার করা যাবে?**
+অবশ্যই — [CV Maker](https://easycvbd.com/resume)-এ এই ছবি বসিয়ে সম্পূর্ণ সিভি তৈরি করুন।
 
-## Screenshot / স্ক্রিনশট
+---
 
-Screenshot placeholder: live tool is on the page above. No screenshot file or source code is included here.
-
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরের পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-passport size photo maker, passport photo crop online, id photo maker bangladesh, passport size photo bd, পাসপোর্ট সাইজ ছবি মেকার, পাসপোর্ট ছবি ক্রপ, সিভির ছবি সাইজ, আইডি ছবি তৈরি, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**What is passport size photo used for?** CVs, job applications, admission, passport and official ID forms.
-
-**Can I use a mobile photo?** Yes, upload a clear front-facing mobile photo.
-
-**Do I need to install software?** No, it works in the browser.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**পাসপোর্ট সাইজ ছবি কোথায় লাগে?** সিভি, চাকরির আবেদন, ভর্তি, পাসপোর্ট ও অফিসিয়াল আইডি ফর্মে।
-
-**মোবাইলের ছবি ব্যবহার করা যাবে কি?** হ্যাঁ, পরিষ্কার সামনের দিকে তোলা মোবাইল ছবি আপলোড করুন।
-
-**সফটওয়্যার ইনস্টল লাগবে কি?** না, ব্রাউজারেই কাজ করে।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — ছবির টুল, CV ও career সেবা: [easycvbd.com](https://easycvbd.com/)*
